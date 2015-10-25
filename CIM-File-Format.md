@@ -53,7 +53,7 @@ Frames - Byte in BCD format
   
 The Disc chunk doesn't do much other than inform the user of how much space is used (or wasted, depending on how you look at it).  
   
-ID - 4CC, either "SDSK" for the SDA or "HDSK" for the HDA
+ID - 4CC, either "SDSK" for the SDA or "HDSK" for the HDA  
 Size - Unsigned integer, total size of the area's disc image  
 Eight bytes of padding  
   
